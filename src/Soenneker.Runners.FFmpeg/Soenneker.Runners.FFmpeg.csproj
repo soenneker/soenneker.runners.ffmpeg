@@ -44,7 +44,7 @@
         <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1476" />
         <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1870" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2756" />
+        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2758" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
