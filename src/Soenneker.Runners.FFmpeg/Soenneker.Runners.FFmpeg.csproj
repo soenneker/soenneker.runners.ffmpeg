@@ -41,7 +41,7 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Runners.Hosting" Version="11.0.2" />
-        <PackageReference Include="Soenneker.Compression.SevenZip" Version="11.0.1169" />
+        <PackageReference Include="Soenneker.Compression.SevenZip" Version="11.0.1170" />
         <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1545" />
         <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1971" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
