@@ -41,11 +41,11 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Runners.Hosting" Version="11.0.2" />
-        <PackageReference Include="Soenneker.Compression.SevenZip" Version="11.0.1172" />
-        <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1547" />
-        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1972" />
+        <PackageReference Include="Soenneker.Compression.SevenZip" Version="11.0.1176" />
+        <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1550" />
+        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1974" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
-        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2918" />
+        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2920" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
